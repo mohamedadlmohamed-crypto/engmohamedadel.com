@@ -14,3 +14,4 @@
 /* AutoRebh page wrappers: let the site use the full page */
 body :has(#ema-site){padding:0!important;margin-left:0!important;margin-right:0!important;max-width:none!important;overflow:visible!important}
 body:has(#ema-site){margin:0;background:#fff}
+#ema-site{overflow:visible!important;overflow-x:clip!important}
