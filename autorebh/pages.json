@@ -1,0 +1,114 @@
+[
+ {
+  "slug": "home",
+  "path": "/",
+  "name": "Home",
+  "title": "المهندس محمد عادل | بيزنس أونلاين وذكاء اصطناعي ومنتجات رقمية",
+  "description": "ENG. Mohamed Adel، مؤسس Online Business Academy. برامج عملية تساعدك على بناء مشروعك الرقمي بالذكاء الاصطناعي والمنتجات الرقمية وأنظمة البيع.",
+  "bytes": 80924
+ },
+ {
+  "slug": "about",
+  "path": "/about",
+  "name": "about",
+  "title": "من هو المهندس محمد عادل؟ خبير البيزنس أونلاين والمشاريع الرقمية",
+  "description": "تعرّف على المهندس محمد عادل: أكثر من 17 عامًا خبرة هندسية و8+ سنوات في البيزنس أونلاين، ومؤسس Online Business Academy.",
+  "bytes": 23018
+ },
+ {
+  "slug": "academy",
+  "path": "/academy",
+  "name": "academy",
+  "title": "Online Business Academy | أكاديمية البيزنس أونلاين – محمد عادل",
+  "description": "أكاديمية متخصصة في تعليم البيزنس أونلاين وصناعة المنتجات الرقمية وتطبيقات الذكاء الاصطناعي. تعلّم، طبّق، وابنِ مشروعك الرقمي.",
+  "bytes": 35901
+ },
+ {
+  "slug": "courses",
+  "path": "/courses",
+  "name": "courses",
+  "title": "كورسات البيزنس أونلاين والربح من الذكاء الاصطناعي والمنتجات الرقمية",
+  "description": "كورس الربح من الذكاء الاصطناعي، كورس الربح من المنتجات الرقمية، وبرنامج التنفيذ الشخصي Growth 1:1 من Online Business Academy.",
+  "bytes": 29252
+ },
+ {
+  "slug": "store",
+  "path": "/store",
+  "name": "store",
+  "title": "المتجر الرقمي | قوالب كانفا وبرومبتات ChatGPT وموارد رقمية جاهزة",
+  "description": "مكتبة منتجات رقمية: برومبتات ChatGPT وقوالب كانفا ونوشن وإكسل وكتب إلكترونية ومنتجات PLR تساعدك على بدء مشروعك الرقمي.",
+  "bytes": 16417
+ },
+ {
+  "slug": "services",
+  "path": "/services",
+  "name": "services",
+  "title": "خدمات بناء المشاريع الرقمية وسيلز فانل والأتمتة للشركات",
+  "description": "نبني للشركات والبراندات والخبراء مشاريع رقمية متكاملة: سيلز فانل وصفحات هبوط، منتجات رقمية، حملات إعلانية، وأنظمة أتمتة وإدارة عملاء.",
+  "bytes": 30016
+ },
+ {
+  "slug": "autorebh",
+  "path": "/autorebh",
+  "name": "autorebh",
+  "title": "AutoRebh | منصة CRM وسيلز فانل وأتمتة التسويق لإدارة أعمالك",
+  "description": "AutoRebh (اوتو ربح) منصة واحدة لإدارة العملاء CRM وصفحات الهبوط والسيلز فانل وأتمتة التسويق والمتابعة، لأصحاب المشاريع والمسوقين.",
+  "bytes": 29678
+ },
+ {
+  "slug": "knowledge-hub",
+  "path": "/knowledge-hub",
+  "name": "knowledge-hub",
+  "title": "مركز المعرفة | مقالات البيزنس أونلاين والذكاء الاصطناعي",
+  "description": "مقالات وأدلة عملية في البيزنس أونلاين والذكاء الاصطناعي وصناعة المنتجات الرقمية والتسويق والسيلز فانل والأتمتة.",
+  "bytes": 12754
+ },
+ {
+  "slug": "work-with-me",
+  "path": "/work-with-me",
+  "name": "work-with-me",
+  "title": "اطلب تنفيذ مشروعك الرقمي | المهندس محمد عادل",
+  "description": "لديك مشروع تريد تطويره؟ أرسل تفاصيله لتنفيذ سيلز فانل أو منتج رقمي أو نظام أتمتة، أو تواصل مباشرة عبر واتساب.",
+  "bytes": 17719
+ },
+ {
+  "slug": "contact",
+  "path": "/contact",
+  "name": "contact",
+  "title": "تواصل مع المهندس محمد عادل | واتساب وفيسبوك",
+  "description": "تواصل مع فريق المهندس محمد عادل و Online Business Academy عبر واتساب أو فيسبوك أو نموذج التواصل.",
+  "bytes": 12780
+ },
+ {
+  "slug": "privacy",
+  "path": "/privacy",
+  "name": "privacy",
+  "title": "سياسة الخصوصية | ENG. MOHAMED ADEL",
+  "description": "سياسة الخصوصية لموقع المهندس محمد عادل.",
+  "bytes": 11213
+ },
+ {
+  "slug": "terms",
+  "path": "/terms",
+  "name": "terms",
+  "title": "الشروط والأحكام | ENG. MOHAMED ADEL",
+  "description": "الشروط والأحكام لموقع المهندس محمد عادل.",
+  "bytes": 10766
+ },
+ {
+  "slug": "usage-policy",
+  "path": "/usage-policy",
+  "name": "usage-policy",
+  "title": "سياسة الاستخدام | ENG. MOHAMED ADEL",
+  "description": "سياسة استخدام موقع المهندس محمد عادل.",
+  "bytes": 10008
+ },
+ {
+  "slug": "intellectual-property",
+  "path": "/intellectual-property",
+  "name": "intellectual-property",
+  "title": "حقوق الملكية | ENG. MOHAMED ADEL",
+  "description": "حقوق الملكية الفكرية لمحتوى موقع المهندس محمد عادل.",
+  "bytes": 10414
+ }
+]
