@@ -12,7 +12,7 @@ const ids = pages.map((p) => p.dataset.page);
 
 const root = document.getElementById("ema-site");
 const current = root ? root.dataset.current : "home";
-const PATHS = {"home": "/", "about": "/about", "academy": "/academy", "courses": "/courses", "store": "/store", "services": "/services", "autorebh": "/autorebh", "knowledge-hub": "/knowledge-hub", "work-with-me": "/work-with-me", "contact": "/contact", "privacy": "/privacy", "terms": "/terms", "usage-policy": "/usage-policy", "intellectual-property": "/intellectual-property"};
+const PATHS = {"home": "/", "about": "/about", "academy": "/academy", "courses": "/programs", "store": "/store", "services": "/services", "autorebh": "/autorebh", "knowledge-hub": "/knowledge-hub", "work-with-me": "/work-with-me", "contact": "/contact", "privacy": "/privacy", "terms": "/terms", "usage-policy": "/usage-policy", "intellectual-property": "/intellectual-property"};
 document.querySelectorAll('nav a[href^="/"]').forEach((a) => {
   const p = a.getAttribute("href").split("#")[0];
   if (p === PATHS[current] && !a.closest("[data-page]")) a.setAttribute("aria-current", "page");
